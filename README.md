@@ -1,14 +1,16 @@
 # Spotify Music Analysis (Databricks)
 
 **Course:** MADSC102 Unlocking the Power of Big Data, Final Exam
+
 **Platform:** Databricks (Free Edition), PySpark, SQL, Databricks Dashboard
+
 **Data source:** Kaggle "Spotify Music Dataset" (Option B, CSV)
 
 ## Project goal
 Find out what separates popular songs from less popular ones, using Spotify audio features, genres and release years.
 
 ## Workflow
-1. **Ingestion:** uploaded two Kaggle CSV files (`high_popularity_spotify_data.csv`: 1,686 rows, `low_popularity_spotify_data.csv`: 3,145 rows) to a Databricks Volume and read them with PySpark.
+1. **Ingestion:** Uploaded two Kaggle CSV files (`high_popularity_spotify_data.csv`: 1,686 rows, `low_popularity_spotify_data.csv`: 3,145 rows) to a Databricks Volume and read them with PySpark.
 2. **Cleaning and preparation (PySpark):**
    - added a `popularity_group` column (high/low) and combined both files with `unionByName` (4,831 rows)
    - kept 15 relevant columns and dropped technical IDs and links
